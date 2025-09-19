@@ -1,0 +1,1 @@
+[![Node CI](https://github.com/costellozatwit/ci-node-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/costellozatwit/ci-node-lab/actions/workflows/ci.yml)
